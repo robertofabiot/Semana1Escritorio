@@ -23,9 +23,9 @@ public class HelloApplication extends Application {
 
         Label lblTitle = new Label("Calculadora");
 
-        Scene scene = new Scene(root);
+        Scene sceneCalculadora = new Scene(root);
         stage.setTitle("UAM");
-        stage.setScene(scene);
+        stage.setScene(sceneCalculadora);
         stage.show();
 
         Label lblNumber1 = new Label("Numero 1");
